@@ -104,6 +104,8 @@ Si l'utilisateur souhaite reproduire, créer une œuvre dérivée, faire un prod
 
 ## 3. Reproduction (si nécessaire)
 
+Si la demande est une commande de pub pour le produit d'un client (« fais-moi la même avec mon produit »), suivez `references/pub-72h.md` du début à la fin ; les étapes ci-dessous s'y appliquent à l'intérieur.
+
 Le rapport se compose de deux parties : la première est l'analyse (structure, indépendamment du modèle utilisé), la seconde est le plan de reproduction (organisé par modèle). Ne fusionnez pas les plans pour la reproduction.
 
 Lorsqu'il y a des plans générés par IA, le plan de reproduction est organisé selon l'intention de l'utilisateur et le modèle réellement utilisé :
@@ -145,6 +147,7 @@ Exécutez d'abord `rea-video remake out/ref` : les plans qui peuvent être faits
 | `references/hyperframes.md` | Confier les plans de rendu par code / MG / animation d'illustration à HyperFrames pour la reproduction : quoi lui donner, comment l'installer |
 | `references/diy.md` | Si l'utilisateur filme ou génère manuellement : coût, comment réassembler les matériaux sur la chronologie originale |
 | `references/memory.md` | Mémoriser les corrections et les préférences |
+| `references/pub-72h.md` | Un client envoie une pub de référence (y compris UGC) et veut la même pour son produit : commande, tri, adaptation, production dans ChatCut, contrôle, livraison en 72 h |
 
 ## 4. Ce qu'il ne faut pas faire
 
