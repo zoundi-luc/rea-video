@@ -64,6 +64,16 @@ Passez à ChatCut le plan validé (vidéo de référence, rapport, `intent.yaml`
 
 Avant chaque génération, donnez au client (ou notez pour le devis) la durée et le nombre de points ChatCut ; soumettez seulement après accord.
 
+### Points de contrôle de l'opérateur
+
+L'opérateur (la personne qui vend l'offre et vous pilote) valide trois fois avant que des points soient dépensés. Arrêtez-vous à chacun, montrez ce qui est demandé, et n'avancez qu'après son « oui » explicite. Une validation ne vaut que pour ce qui a été montré : si vous modifiez ensuite un prompt, l'avatar ou le plan test, redemandez.
+
+1. **Prompts.** Une fois `rea-video plan` sans ❌, montrez le contenu de `remake/prompts.json`, unité par unité : le prompt final, les images de référence fournies (dans l'ordre où le prompt les cite), le modèle et la durée. L'opérateur peut réécrire un prompt directement dans le fichier ; dans ce cas relancez `rea-video plan` et remontrez l'unité modifiée.
+2. **Avatar ou personnage.** Quand la pub contient un personnage (UGC IA, présentateur, avatar), générez d'abord une image fixe du personnage (`chatcut-image-gen`) d'après le profil de la commande, et montrez-la avec son coût. Proposez une autre version tant qu'il n'est pas validé. Une fois validé, enregistrez-le dans les assets ChatCut (`manage_character`) et utilisez cette même image comme référence dans tous les plans où il apparaît. Ne générez aucun plan vidéo de ce personnage avant cette validation.
+3. **Plan test.** Générez un seul plan avant les autres, de préférence celui qui montre le produit et le personnage ensemble (sinon l'accroche). Montrez le résultat avec le prompt utilisé et les points consommés. Si l'opérateur le refuse, corrigez le prompt, l'avatar ou le modèle et régénérez ce seul plan. Lancez les autres plans seulement après validation du plan test, en rappelant le coût total restant.
+
+Notez dans `remake/validations.md` qui a validé quoi et quand (pas dans `remake/status.md`, que `rea-video remake` réécrit à chaque passage).
+
 ### UGC
 
 - **UGC IA (inclus)** : personnage IA générique selon le profil de l'étape 1, phrases du script adapté, ton repris de la section « Performance et émotion » du rapport. Les plans du produit en main et les gros plans d'étiquette suivent la règle « produit lisible » de `remake.md` : vraie photo incrustée, pas de génération.
